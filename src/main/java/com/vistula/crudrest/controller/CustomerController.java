@@ -96,4 +96,12 @@ public class CustomerController {
                 || c.getLastName() == null || c.getLastName().isBlank()
                 || c.getEmail() == null || c.getEmail().isBlank();
     }
+
+    @GetMapping("/statistics")
+public ResponseEntity> getStatistics() {
+    return ResponseEntity.ok(Map.of(
+        "totalCustomers", storage.size(),
+        "contributorStudentId", "72997"
+    ));
+}
 }
