@@ -98,10 +98,10 @@ public class CustomerController {
     }
 
     @GetMapping("/statistics")
-public ResponseEntity> getStatistics() {
-    return ResponseEntity.ok(Map.of(
-        "totalCustomers", storage.size(),
-        "contributorStudentId", "72997"
-    ));
-}
+    public ResponseEntity getStatistics() {
+        return ResponseEntity.ok(Map.of(
+                "totalCustomers", storage.size(),
+                "contributorStudentId", "72997"
+        ));
+    }
 }
